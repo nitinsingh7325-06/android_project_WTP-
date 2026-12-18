@@ -13,3 +13,9 @@
 .externalNativeBuild
 .cxx
 local.properties
+*.aab
+*.jks
+*.keystore
+mapping.txt
+__pycache__/
+*.pyc
