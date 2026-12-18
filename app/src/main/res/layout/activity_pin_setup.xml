@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/pinSetupRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_cyber_gradient"
+    android:orientation="vertical"
+    android:paddingHorizontal="20dp"
+    android:paddingTop="14dp"
+    android:paddingBottom="18dp">
+
+    <!-- Top Navigation & Step/Mode Badge -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/btnPinBack"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:background="@drawable/bg_icon_container_blue"
+            android:contentDescription="@string/cd_back"
+            android:elevation="1dp"
+            android:padding="10dp"
+            android:src="@drawable/ic_back"
+            app:tint="@color/navy_mid" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/tvPinStepBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_badge_blue"
+            android:fontFamily="sans-serif-medium"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="5dp"
+            android:text="@string/pin_step_1"
+            android:textColor="@color/cyber_blue"
+            android:textSize="11.5sp" />
+    </LinearLayout>
+
+    <!-- Elevated PIN Prompt Card -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginVertical="14dp"
+        android:layout_weight="1"
+        app:cardBackgroundColor="@color/cyber_surface_card"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="3dp"
+        app:strokeColor="@color/cyber_stroke_subtle"
+        app:strokeWidth="1dp">
+
+        <LinearLayout
+            android:id="@+id/pinPromptGroup"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingHorizontal="22dp"
+            android:paddingVertical="20dp">
+
+            <FrameLayout
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:background="@drawable/bg_navy_hero"
+                android:elevation="3dp">
+
+                <ImageView
+                    android:id="@+id/ivPinLockIcon"
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_pin_lock"
+                    app:tint="@color/white" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/tvPinTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="sans-serif-bold"
+                android:gravity="center"
+                android:text="@string/pin_create_title"
+                android:textColor="@color/cyber_text_primary"
+                android:textSize="22sp" />
+
+            <TextView
+                android:id="@+id/tvPinSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:lineSpacingExtra="3dp"
+                android:paddingHorizontal="8dp"
+                android:text="@string/pin_create_subtitle"
+                android:textColor="@color/cyber_text_secondary"
+                android:textSize="13.5sp" />
+
+            <TextView
+                android:id="@+id/tvPinEventContext"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_badge_blue"
+                android:fontFamily="sans-serif-medium"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="5dp"
+                android:textColor="@color/cyber_blue"
+                android:textSize="11.5sp"
+                android:visibility="gone" />
+
+            <!-- 4 PIN Dots -->
+            <LinearLayout
+                android:id="@+id/pinDotsContainer"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <View
+                    android:id="@+id/pinDot1"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_marginHorizontal="11dp"
+                    android:background="@drawable/bg_pin_dot_empty" />
+
+                <View
+                    android:id="@+id/pinDot2"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_marginHorizontal="11dp"
+                    android:background="@drawable/bg_pin_dot_empty" />
+
+                <View
+                    android:id="@+id/pinDot3"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_marginHorizontal="11dp"
+                    android:background="@drawable/bg_pin_dot_empty" />
+
+                <View
+                    android:id="@+id/pinDot4"
+                    android:layout_width="18dp"
+                    android:layout_height="18dp"
+                    android:layout_marginHorizontal="11dp"
+                    android:background="@drawable/bg_pin_dot_empty" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvPinStatusMsg"
+                android:layout_width="wrap_content"
+                android:layout_height="24dp"
+                android:layout_marginTop="14dp"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center"
+                android:textColor="@color/cyber_error"
+                android:textSize="13sp"
+                android:visibility="invisible" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Tactile Keypad -->
+    <include
+        android:id="@+id/pinKeypadInclude"
+        layout="@layout/include_pin_keypad"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>

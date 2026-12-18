@@ -1,0 +1,313 @@
+<resources>
+    <string name="app_name">WTP – Who Touched My Phone</string>
+    <string name="app_short_name">WTP</string>
+    <string name="splash_brand_wtf">WTP</string>
+    <string name="app_tagline">WHO TOUCHED MY PHONE</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_shield_desc">WTP Security Shield</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_badge">DEVICE PROTECTION</string>
+    <string name="welcome_title">Know Every Touch.\nProtect Your Privacy.</string>
+    <string name="welcome_subtitle">WTP monitors unattended phone pickups, captures photo evidence on unverified access, and tracks apps opened during unverified sessions.</string>
+    <string name="welcome_feature_1_title">Pickup &amp; Motion Detection</string>
+    <string name="welcome_feature_1_desc">Detects when your phone is picked up after 5 minutes of stillness using on-device motion analysis.</string>
+    <string name="welcome_feature_2_title">PIN Lock &amp; Alarm</string>
+    <string name="welcome_feature_2_desc">Triggers an audible alarm and front-camera photo capture on unverified activity until your 4-digit PIN stops it.</string>
+    <string name="welcome_feature_3_title">Activity Trace &amp; Face ID</string>
+    <string name="welcome_feature_3_desc">Records foreground apps only during unverified sessions alongside optional on-device Face ID checks.</string>
+    <string name="welcome_cta">Set Security PIN</string>
+    <string name="welcome_back_dashboard">Back to Dashboard</string>
+
+    <!-- PIN Screen (Setup, Change & Ownership Verification) -->
+    <string name="pin_verify_badge">VERIFY OWNER</string>
+    <string name="pin_alarm_active_badge">ALARM ACTIVE</string>
+    <string name="pin_create_title">Create Security PIN</string>
+    <string name="pin_create_subtitle">Enter a 4-digit PIN to protect your dashboard, alarm controls, and activity logs.</string>
+    <string name="pin_confirm_title">Confirm Security PIN</string>
+    <string name="pin_confirm_subtitle">Re-enter your 4-digit PIN to confirm.</string>
+    <string name="pin_change_title">Update Security PIN</string>
+    <string name="pin_change_subtitle">Choose a new 4-digit security PIN.</string>
+    <string name="pin_verify_title">Verify Owner PIN</string>
+    <string name="pin_verify_subtitle">A pickup was detected while unattended. Enter your 4-digit PIN to confirm ownership.</string>
+    <string name="pin_alarm_verify_title">Stop Intruder Alarm</string>
+    <string name="pin_alarm_verify_subtitle">Unverified activity triggered the alarm. Enter your 4-digit owner PIN to stop it.</string>
+    <string name="pin_verify_event_time_fmt">Pickup recorded at %1$s</string>
+    <string name="pin_verify_wrong_error">Incorrect PIN. Please try again.</string>
+    <string name="pin_verify_success">Owner verified</string>
+    <string name="pin_alarm_stopped_success">Owner verified • Alarm stopped</string>
+    <string name="pin_mismatch_error">PINs do not match. Please try again.</string>
+    <string name="pin_saved_success">Security PIN saved</string>
+    <string name="pin_clear">CLR</string>
+    <string name="pin_backspace_desc">Delete digit</string>
+    <string name="pin_step_1">STEP 1 OF 2</string>
+    <string name="pin_step_2">STEP 2 OF 2</string>
+
+    <!-- Home Dashboard -->
+    <string name="dashboard_brand">WTP</string>
+    <string name="dashboard_subtitle">Who Touched My Phone</string>
+    <string name="status_armed_pill">MONITORING</string>
+    <string name="status_unattended_pill">UNATTENDED</string>
+    <string name="status_pending_pill">VERIFY PIN</string>
+    <string name="status_alarm_pill">ALARM ON</string>
+    <string name="status_standby_pill">OFF</string>
+    <string name="protection_active_title">Protection Active</string>
+    <string name="protection_active_desc">Monitoring movement. Phone marks unattended after 5 minutes of stillness.</string>
+    <string name="protection_unattended_title">Unattended Mode Ready</string>
+    <string name="protection_unattended_desc">Device was stationary for 5 minutes. Any pickup will require PIN verification.</string>
+    <string name="protection_pending_title">Verification Required</string>
+    <string name="protection_pending_desc">Recent pickup needs PIN confirmation. Tap below or open the notification.</string>
+    <string name="protection_alarm_title">Intruder Alarm Active</string>
+    <string name="protection_alarm_desc">Unverified activity detected. Enter your 4-digit owner PIN to stop the alarm and tracking.</string>
+    <string name="protection_inactive_title">Protection Off</string>
+    <string name="protection_inactive_desc">Background pickup detection is off. Tap the power button to turn protection on.</string>
+    <string name="protection_pin_configured">PIN Lock: Enabled</string>
+    <string name="protection_last_updated_fmt">Updated: %1$s</string>
+    <string name="protection_never_toggled">Ready to enable</string>
+    <string name="dashboard_telemetry_standby">Monitoring off • Tap power to start</string>
+    <string name="dashboard_telemetry_monitoring_fmt">Stillness: %1$s / 5m • %2$s</string>
+    <string name="dashboard_telemetry_unattended">Unattended • Watching for pickup (%1$s)</string>
+    <string name="dashboard_telemetry_pickup">Pickup detected • Waiting for screen</string>
+    <string name="dashboard_telemetry_pending">Verification pending • Tap here to enter PIN</string>
+    <string name="dashboard_telemetry_alarm">Alarm active • Tap here or Stop Alarm below</string>
+    <string name="dashboard_stop_alarm_btn">Stop Alarm (Verify PIN)</string>
+    <string name="dashboard_ml_standby">Model Ready</string>
+    <string name="dashboard_ml_fmt">Motion: %1$s (%2$d%%)</string>
+    <string name="dashboard_notif_perm_banner">Allow notifications so PIN verification and alarm alerts appear immediately after pickup.</string>
+    <string name="dashboard_notif_perm_action">Allow</string>
+    <string name="dashboard_modules_header">MODULES</string>
+
+    <!-- Dashboard Cards -->
+    <string name="card_activity_title">Activity History</string>
+    <string name="card_activity_subtitle">Pickups, photos &amp; app trace</string>
+    <string name="card_activity_count_fmt">%1$d events</string>
+    <string name="card_intruder_title">Intruder Gallery</string>
+    <string name="card_intruder_subtitle">Saved intruder photos</string>
+    <string name="card_intruder_count_fmt">%1$d photos</string>
+    <string name="card_usage_title">App Usage</string>
+    <string name="card_usage_subtitle">Unverified session trace</string>
+    <string name="card_settings_title">Settings</string>
+    <string name="card_settings_subtitle">Permissions, PIN &amp; info</string>
+
+    <!-- Module Toolbar Badge -->
+    <string name="module_phase2_badge">Active</string>
+
+    <!-- Activity History -->
+    <string name="activity_screen_title">Activity History</string>
+    <string name="activity_screen_subtitle">Pickups, photos, alarms &amp; app trace</string>
+    <string name="activity_stat_total">TOTAL</string>
+    <string name="activity_stat_verified">VERIFIED</string>
+    <string name="activity_stat_unverified">UNVERIFIED</string>
+    <string name="activity_stat_pending">PENDING</string>
+    <string name="activity_filter_all">All</string>
+    <string name="activity_filter_verified">Owner Verified</string>
+    <string name="activity_filter_unverified">Unverified</string>
+    <string name="activity_filter_pending">Pending</string>
+    <string name="activity_clear_btn">Clear</string>
+    <string name="activity_clear_title">Clear Activity History?</string>
+    <string name="activity_clear_msg">This removes all locally saved pickup and verification logs from this device.</string>
+    <string name="activity_clear_confirm">Clear Logs</string>
+    <string name="activity_empty_title">No Activity Yet</string>
+    <string name="activity_empty_desc">No activity recorded.</string>
+    <string name="activity_empty_filtered_title">No Matching Events</string>
+    <string name="activity_empty_filtered_desc">No matching events.</string>
+    <string name="activity_event_title">Phone Pickup Detected</string>
+    <string name="activity_status_owner_verified">Owner Verified</string>
+    <string name="activity_status_unverified">Unverified Activity</string>
+    <string name="activity_status_pending">Verification Pending</string>
+    <string name="activity_status_reminder">Reminder Sent</string>
+    <string name="activity_verify_now">Verify PIN</string>
+    <string name="activity_view_photo">View Photo</string>
+    <string name="activity_photo_captured_label">Photo Evidence Saved</string>
+    <string name="activity_detail_screen_active_prompt">Pickup detected after unattended period; verification notification posted.</string>
+    <string name="activity_detail_reminder_sent">20-second verification reminder sent; awaiting PIN entry.</string>
+    <string name="activity_detail_owner_verified">Ownership confirmed via valid 4-digit PIN.</string>
+    <string name="activity_detail_unverified_saved">Saved as Unverified Activity after reminder window elapsed; alarm &amp; photo capture triggered.</string>
+    <string name="activity_detail_unverified_camera_notif">Saved as Unverified Activity after reminder window elapsed; alarm triggered and photo capture queued.</string>
+    <string name="activity_verified_at_fmt">Verified at %1$s</string>
+    <string name="activity_ml_badge_fmt">Motion: %1$s • %2$d%%</string>
+    <string name="activity_alarm_triggered_badge">Alarm Triggered</string>
+    <string name="activity_alarm_silenced_fmt">Alarm Stopped (%1$s)</string>
+    <string name="activity_app_trace_prefix">Unverified App Trace: </string>
+
+    <!-- Intruder Gallery (CameraX Encrypted Storage) -->
+    <string name="intruder_screen_title">Intruder Gallery</string>
+    <string name="intruder_screen_subtitle">Encrypted local photo storage</string>
+    <string name="intruder_perm_banner">Camera permission is required to capture photos during unverified activity or wrong PIN attempts.</string>
+    <string name="intruder_perm_grant">Grant</string>
+    <string name="intruder_stat_total">PHOTOS</string>
+    <string name="intruder_stat_unverified">UNVERIFIED</string>
+    <string name="intruder_stat_wrong_pin">WRONG PIN</string>
+    <string name="intruder_clear_all">Clear All</string>
+    <string name="intruder_clear_title">Delete All Photos?</string>
+    <string name="intruder_clear_msg">Permanently delete all saved intruder photos from this device?</string>
+    <string name="intruder_clear_confirm">Delete All</string>
+    <string name="intruder_delete_single">Delete Photo</string>
+    <string name="intruder_empty_title">No Intruder Photos</string>
+    <string name="intruder_empty_desc">No photos saved.</string>
+    <string name="intruder_trigger_unverified">UNVERIFIED</string>
+    <string name="intruder_trigger_wrong_pin">WRONG PIN</string>
+    <string name="intruder_trigger_unknown_face">UNKNOWN FACE</string>
+
+    <!-- App Usage (Unverified-Only UsageStatsManager) -->
+    <string name="usage_screen_title">App Usage</string>
+    <string name="usage_screen_subtitle">Apps opened during unverified sessions</string>
+    <string name="usage_perm_banner">Usage Access permission is needed to record apps opened during unverified sessions.</string>
+    <string name="usage_perm_grant">Enable</string>
+    <string name="usage_stat_apps">APPS</string>
+    <string name="usage_stat_sessions">SESSIONS</string>
+    <string name="usage_stat_total_time">DURATION</string>
+    <string name="usage_policy_active">Tracking active • Recording apps until owner PIN verification</string>
+    <string name="usage_policy_idle">Owner verified / Idle • Only unverified sessions are recorded</string>
+    <string name="usage_empty_perm_title">Usage Access Needed</string>
+    <string name="usage_empty_perm_desc">Usage access needed.</string>
+    <string name="usage_empty_data_title">No Unverified App Activity</string>
+    <string name="usage_empty_data_desc">No unverified app activity.</string>
+    <string name="usage_setup_dialog_title">Usage Access (Optional)</string>
+    <string name="usage_setup_dialog_msg">Allow Usage Access so WTP can record which apps are opened during unverified sessions. If Android blocks this setting, you can skip it without affecting any other protection features.</string>
+    <string name="usage_setup_allow_btn">Open Usage Settings</string>
+    <string name="usage_setup_skip_btn">Skip for Now</string>
+    <string name="usage_setup_blocked_title">Usage Access Not Enabled</string>
+    <string name="usage_setup_blocked_msg">Usage Access was not enabled or is restricted by this device. Pickup detection, PIN verification, alarm, and camera evidence will continue working normally.</string>
+    <string name="usage_setup_restricted_msg">Usage Access was not granted. If Android showed \"App was denied access\" or \"Restricted setting\", tap Open App Info below, open the top-right ⋮ menu, select \"Allow restricted settings\", then return to Usage Access to turn it on.</string>
+    <string name="usage_setup_after_app_info_title">Enable Usage Access</string>
+    <string name="usage_setup_after_app_info_msg">After allowing restricted settings in App Info, open Usage Settings and turn on Usage Access for WTP.</string>
+    <string name="usage_setup_app_info_btn">Open App Info</string>
+    <string name="usage_setup_continue_btn">Continue</string>
+    <string name="usage_settings_unavailable">Usage Access settings could not be opened on this device. Other protection features are unaffected.</string>
+    <string name="activity_session_details_title">Session Details</string>
+    <string name="activity_session_apps_header">Apps Used During Unverified Session</string>
+    <string name="activity_session_no_apps">No third-party foreground apps recorded for this session.</string>
+
+    <!-- Settings & About Screen -->
+    <string name="settings_screen_title">Settings</string>
+    <string name="settings_screen_subtitle">Monitoring, permissions &amp; info</string>
+    <string name="settings_section_security">PROTECTION &amp; PERMISSIONS</string>
+    <string name="settings_section_access">PIN &amp; FACE ID</string>
+    <string name="settings_protection_title">Device Protection</string>
+    <string name="settings_protection_desc">Monitor movement and pickup events in the background</string>
+    <string name="settings_stop_alarm_title">Active Intruder Alarm</string>
+    <string name="settings_stop_alarm_desc">Enter your 4-digit owner PIN to stop the alarm</string>
+    <string name="settings_stop_alarm_action">Stop Alarm</string>
+    <string name="settings_notif_title">Notifications</string>
+    <string name="settings_notif_desc_ok">PIN prompts, reminders &amp; alarm alerts enabled</string>
+    <string name="settings_notif_desc_missing">Required for PIN verification and alarm alerts</string>
+    <string name="settings_notif_status_ok">Allowed</string>
+    <string name="settings_notif_status_missing">Enable</string>
+    <string name="settings_camera_title">Camera Access</string>
+    <string name="settings_camera_desc_ok">Front camera ready for intruder photo evidence</string>
+    <string name="settings_camera_desc_missing">Allow Camera permission for photo evidence</string>
+    <string name="settings_usage_title">Usage Access</string>
+    <string name="settings_usage_desc_ok">Records apps opened during unverified sessions</string>
+    <string name="settings_usage_desc_missing">Allow Usage Access to track apps during unverified sessions</string>
+    <string name="settings_battery_title">Background Battery</string>
+    <string name="settings_battery_desc_ok">Unrestricted background monitoring allowed</string>
+    <string name="settings_battery_desc_opt">Recommended for reliable standby detection</string>
+    <string name="settings_battery_status_ok">Unrestricted</string>
+    <string name="settings_battery_status_opt">Optimize</string>
+    <string name="settings_rules_title">Detection Timers</string>
+    <string name="settings_rules_desc">5 min stillness → unattended • 20s reminder → alarm</string>
+    <string name="settings_rules_value">5m / 20s</string>
+    <string name="settings_change_pin_title">Change Security PIN</string>
+    <string name="settings_change_pin_desc">Update your 4-digit security PIN</string>
+    <string name="settings_welcome_title">App Overview</string>
+    <string name="settings_welcome_desc">Review how WTP protects your device</string>
+    <string name="settings_section_about">ABOUT WTP</string>
+    <string name="settings_about_app_title">WTP – Who Touched My Phone</string>
+    <string name="settings_about_app_desc">On-device pickup detection, photo evidence &amp; activity log</string>
+    <string name="settings_about_ml_title">Movement Detection Model</string>
+    <string name="settings_about_ml_desc_fmt">Normal / Pickup / Suspicious • %1$.1f%% test accuracy</string>
+    <string name="settings_about_ml_desc_fallback">Normal Movement, Phone Pickup &amp; Suspicious Movement</string>
+    <string name="settings_about_ml_value">On-Device</string>
+    <string name="settings_phase_title">App Version</string>
+    <string name="settings_version_desc_fmt">Installed version: %1$s</string>
+    <string name="settings_pin_status_title">PIN Lock Status</string>
+    <string name="settings_pin_status_configured">Configured</string>
+    <string name="settings_pin_status_unset">Not Set</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_service_name">Protection Monitoring</string>
+    <string name="notif_channel_service_desc">Keeps accelerometer and ML pickup detection active while Protection is ON</string>
+    <string name="notif_channel_alert_name">Ownership Verification Alerts</string>
+    <string name="notif_channel_alert_desc">Discreet PIN prompts and 20-second reminders after unattended pickup</string>
+    <string name="notif_channel_alarm_name">Intruder Alarm Alerts</string>
+    <string name="notif_channel_alarm_desc">Urgent full-screen alarm prompt requiring owner PIN to silence</string>
+    <string name="notif_service_title_active">WTP Protection Active</string>
+    <string name="notif_service_body_monitoring">Monitoring movement • 5 min stillness arms unattended mode</string>
+    <string name="notif_service_body_unattended">Device unattended • Watching for pickup movement</string>
+    <string name="notif_service_body_pickup">Pickup recorded • Waiting for verification</string>
+    <string name="notif_service_body_pending">Verification pending • Tap alert to verify PIN</string>
+    <string name="notif_verify_title">WTP Ownership Verification</string>
+    <string name="notif_verify_body">Device pickup was detected while unattended. Tap to enter your 4-digit PIN.</string>
+    <string name="notif_verify_reminder_title">WTP Verification Reminder</string>
+    <string name="notif_verify_reminder_body">Please enter your 4-digit PIN now before the intruder alarm triggers.</string>
+    <string name="notif_alarm_title">WTP ALARM • Unverified Activity</string>
+    <string name="notif_alarm_body">Unverified device access detected! Tap now to enter your 4-digit owner PIN and stop the alarm.</string>
+    <string name="notif_alarm_body_camera_workflow">Alarm active! Android restricts background camera capture—tap to verify your PIN and trigger foreground CameraX capture.</string>
+    <string name="notif_action_stop_alarm_pin">Stop Alarm (PIN)</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_protection_toggle">Toggle protection on or off</string>
+    <string name="cd_intruder_photo">Captured intruder photograph</string>
+
+    <!-- Owner Face Recognition (Preserved) -->
+    <string name="face_badge_on_device">ON-DEVICE CHECK</string>
+    <string name="face_reg_title">Register Owner Face</string>
+    <string name="face_reg_subtitle">Encrypted front-camera enrollment</string>
+    <string name="face_reg_guide_align">Align your face inside the scan frame</string>
+    <string name="face_reg_guide_too_far">Move slightly closer to the front camera</string>
+    <string name="face_reg_guide_straight">Look straight at the camera</string>
+    <string name="face_reg_guide_multiple">Only one face should be visible</string>
+    <string name="face_reg_capturing_fmt">Hold steady • Capturing %1$d/%2$d</string>
+    <string name="face_reg_success_title">Owner Face Registered</string>
+    <string name="face_reg_success_desc">Your facial embedding is encrypted with Android Keystore and stored locally on this device.</string>
+    <string name="face_reg_done">Return to Dashboard</string>
+    <string name="face_reg_reregister">Re-register Face</string>
+
+    <string name="face_ver_title">Owner Verification</string>
+    <string name="face_ver_subtitle">On-device MobileFaceNet check</string>
+    <string name="face_ver_trigger_manual">MANUAL CHECK</string>
+    <string name="face_ver_trigger_movement">MOVEMENT DETECTED</string>
+    <string name="face_ver_scanning">Scanning front camera for owner face…</string>
+    <string name="face_ver_owner_verified">Owner Verified</string>
+    <string name="face_ver_unknown_person">Unknown Person</string>
+    <string name="face_ver_verified_desc_fmt">Identity matched on-device (Confidence: %1$d%%)</string>
+    <string name="face_ver_unknown_desc_fmt">Face does not match registered owner (Score: %1$d%%)</string>
+    <string name="face_ver_timeout_title">No Face Detected</string>
+    <string name="face_ver_timeout_desc">Verification timed out without a clear frontal face. Tap Retry Scan to check again.</string>
+    <string name="face_ver_retry">Retry Scan</string>
+    <string name="face_ver_not_registered">No owner face is registered yet. Register your face first.</string>
+
+    <string name="face_perm_title">Camera Permission Required</string>
+    <string name="face_perm_desc">Front camera access is needed to register and verify the owner\'s face locally on your device. No images leave your phone.</string>
+    <string name="face_perm_grant">Grant Camera Permission</string>
+    <string name="face_perm_open_settings">Open App Settings</string>
+    <string name="face_perm_denied_permanent">Camera permission was permanently denied. Enable Camera access in Android App Settings to continue.</string>
+    <string name="face_err_no_front_camera">Front camera is unavailable on this device.</string>
+    <string name="face_err_model_init">Failed to initialize on-device face recognition model.</string>
+    <string name="face_err_storage">Unable to securely store or read encrypted face data.</string>
+
+    <!-- Dashboard & Settings Owner Face Integration -->
+    <string name="dashboard_face_not_registered">Face ID: Not Registered</string>
+    <string name="dashboard_face_armed_ready">Face ID: Enrolled • Ready</string>
+    <string name="dashboard_face_verified">Owner Verified</string>
+    <string name="dashboard_face_unknown">Unknown Person</string>
+    <string name="dashboard_face_action_register">Register</string>
+    <string name="dashboard_face_action_verify">Verify</string>
+
+    <string name="settings_face_reg_title">Owner Face Recognition</string>
+    <string name="settings_face_reg_desc_set">Face enrolled • Tap to re-register owner</string>
+    <string name="settings_face_reg_desc_unset">Enroll owner face with front camera</string>
+    <string name="settings_face_verify_title">Verify Owner Identity</string>
+    <string name="settings_face_verify_desc">Run live front-camera face matching</string>
+    <string name="settings_face_clear_title">Clear Enrolled Face Data</string>
+    <string name="settings_face_clear_desc">Remove encrypted owner embedding from device</string>
+    <string name="settings_face_clear_confirm_title">Remove Owner Face?</string>
+    <string name="settings_face_clear_confirm_msg">This deletes your encrypted facial embedding from this device. You can re-register anytime.</string>
+    <string name="settings_face_clear_confirm_btn">Remove</string>
+    <string name="settings_face_clear_cancel_btn">Cancel</string>
+    <string name="settings_face_status_registered">Registered</string>
+    <string name="settings_face_status_unset">Not Set</string>
+</resources>

@@ -1,0 +1,73 @@
+{
+  "model_file": "movement_classifier.tflite",
+  "num_features": 18,
+  "classes": [
+    "NORMAL_MOVEMENT",
+    "PHONE_PICKUP",
+    "SUSPICIOUS_MOVEMENT"
+  ],
+  "uci_har_included": true,
+  "train_samples": 11519,
+  "val_samples": 2033,
+  "test_samples": 5147,
+  "epochs_trained": 45,
+  "tflite_test_accuracy": 0.9996,
+  "confusion_matrix": [
+    [
+      1959,
+      1,
+      0
+    ],
+    [
+      0,
+      1399,
+      1
+    ],
+    [
+      0,
+      0,
+      1787
+    ]
+  ],
+  "classification_report": {
+    "NORMAL_MOVEMENT": {
+      "precision": 1.0,
+      "recall": 0.9994897959183674,
+      "f1-score": 0.999744832865527,
+      "support": 1960.0
+    },
+    "PHONE_PICKUP": {
+      "precision": 0.9992857142857143,
+      "recall": 0.9992857142857143,
+      "f1-score": 0.9992857142857143,
+      "support": 1400.0
+    },
+    "SUSPICIOUS_MOVEMENT": {
+      "precision": 0.9994407158836689,
+      "recall": 1.0,
+      "f1-score": 0.9997202797202798,
+      "support": 1787.0
+    },
+    "accuracy": 0.9996114241305615,
+    "macro avg": {
+      "precision": 0.9995754767231277,
+      "recall": 0.999591836734694,
+      "f1-score": 0.9995836089571736,
+      "support": 5147.0
+    },
+    "weighted avg": {
+      "precision": 0.9996115327927173,
+      "recall": 0.9996114241305615,
+      "f1-score": 0.9996114265157515,
+      "support": 5147.0
+    }
+  },
+  "input_shape": [
+    1,
+    18
+  ],
+  "output_shape": [
+    1,
+    3
+  ]
+}

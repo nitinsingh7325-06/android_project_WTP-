@@ -1,0 +1,11 @@
+{
+  "classes": [
+    "NORMAL_MOVEMENT",
+    "PHONE_PICKUP",
+    "SUSPICIOUS_MOVEMENT"
+  ],
+  "num_features": 18,
+  "test_accuracy": 0.9996,
+  "test_samples": 5147,
+  "uci_har_included": true
+}

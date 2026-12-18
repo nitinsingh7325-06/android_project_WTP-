@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Navy Blue Palette -->
+    <color name="navy_deep">#0E2347</color>
+    <color name="navy_mid">#153466</color>
+    <color name="navy_light">#1D4687</color>
+    <color name="navy_surface_translucent">#22FFFFFF</color>
+    <color name="navy_stroke_translucent">#3BFFFFFF</color>
+    <color name="navy_text_secondary">#D4E4FA</color>
+    <color name="navy_text_muted">#9CB9E6</color>
+
+    <!-- Cool Soft-Blue Canvas -->
+    <color name="cyber_bg_primary">#F2F6FC</color>
+    <color name="cyber_bg_secondary">#E7EFFA</color>
+    <color name="cyber_bg_tertiary">#DCE7F7</color>
+
+    <!-- Clean Elevated White Surfaces -->
+    <color name="cyber_surface_card">#FFFFFF</color>
+    <color name="cyber_surface_elevated">#EEF4FD</color>
+    <color name="cyber_surface_pressed">#E1ECFC</color>
+
+    <!-- Soft Borders & Dividers -->
+    <color name="cyber_stroke_subtle">#DFEAFA</color>
+    <color name="cyber_stroke_blue">#B6D1F7</color>
+    <color name="cyber_stroke_green">#A3E0C0</color>
+    <color name="cyber_stroke_violet">#C2D5F0</color>
+    <color name="cyber_stroke_glass">#E2EAF6</color>
+
+    <!-- Soft Blue & Calm Accents -->
+    <color name="cyber_cyan">#1D4ED8</color>
+    <color name="cyber_cyan_dim">#EBF2FE</color>
+    <color name="cyber_cyan_glow">#1E1D4ED8</color>
+
+    <color name="cyber_blue">#1D4ED8</color>
+    <color name="cyber_electric_blue">#3B82F6</color>
+    <color name="cyber_blue_deep">#93C5FD</color>
+    <color name="cyber_blue_dim">#EBF2FE</color>
+    <color name="cyber_blue_glow">#1E3B82F6</color>
+
+    <color name="cyber_violet">#2B4C7E</color>
+    <color name="cyber_violet_deep">#1F3963</color>
+    <color name="cyber_violet_dim">#ECF1FA</color>
+    <color name="cyber_violet_glow">#1A2B4C7E</color>
+
+    <color name="cyber_green">#15803D</color>
+    <color name="cyber_green_bright">#16A34A</color>
+    <color name="cyber_green_dim">#E8F7EE</color>
+    <color name="cyber_green_glow">#1F16A34A</color>
+
+    <!-- Semantic Status -->
+    <color name="cyber_error">#DC2626</color>
+    <color name="cyber_error_dim">#FEECEC</color>
+    <color name="cyber_warning">#B45309</color>
+    <color name="cyber_warning_dim">#FEF3C7</color>
+
+    <!-- Typography (Deep Navy Ink & Soft Slate) -->
+    <color name="cyber_text_primary">#0E2347</color>
+    <color name="cyber_text_secondary">#4A607F</color>
+    <color name="cyber_text_muted">#6E839F</color>
+</resources>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer Shield Halo -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,20.5 L81.5,31 L81.5,53 C81.5,70.5 68.5,81.8 54,87.5 C39.5,81.8 26.5,70.5 26.5,53 L26.5,31 Z"
+        android:strokeWidth="4.2">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="81"
+                android:endY="85"
+                android:startX="27"
+                android:startY="21"
+                android:type="linear">
+                <item
+                    android:color="#4D00E5FF"
+                    android:offset="0.0" />
+                <item
+                    android:color="#4D8B5CF6"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Shield Core Fill -->
+    <path
+        android:fillColor="#EC09122B"
+        android:pathData="M54,23 L79,32.5 L79,53 C79,68.8 67,79.2 54,84.5 C41,79.2 29,68.8 29,53 L29,32.5 Z" />
+
+    <!-- Shield Gradient Border -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,23 L79,32.5 L79,53 C79,68.8 67,79.2 54,84.5 C41,79.2 29,68.8 29,53 L29,32.5 Z"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.8">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="79"
+                android:endY="83"
+                android:startX="29"
+                android:startY="24"
+                android:type="linear">
+                <item
+                    android:color="#FF00E5FF"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FF2979FF"
+                    android:offset="0.5" />
+                <item
+                    android:color="#FF8B5CF6"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Cyber-Eye Outer Contour (Shifted slightly up to make room for WTP crest bar) -->
+    <path
+        android:fillColor="#1A00E5FF"
+        android:pathData="M35.5,47.5 C41.2,39.0 47.4,36.0 54.0,36.0 C60.6,36.0 66.8,39.0 72.5,47.5 C66.8,56.0 60.6,59.0 54.0,59.0 C47.4,59.0 41.2,56.0 35.5,47.5 Z"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.4">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="72.5"
+                android:endY="47.5"
+                android:startX="35.5"
+                android:startY="47.5"
+                android:type="linear">
+                <item
+                    android:color="#FF00E5FF"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FF2979FF"
+                    android:offset="0.55" />
+                <item
+                    android:color="#FF8B5CF6"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Iris Ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,47.5 m-6.8,0 a6.8,6.8 0 1,0 13.6,0 a6.8,6.8 0 1,0 -13.6,0"
+        android:strokeWidth="2.0">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="60.8"
+                android:endY="54.3"
+                android:startX="47.2"
+                android:startY="40.7"
+                android:type="linear">
+                <item
+                    android:color="#FF00E5FF"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FF00E676"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Pupil Core -->
+    <path
+        android:fillColor="#FF00E5FF"
+        android:pathData="M54,47.5 m-3.0,0 a3.0,3.0 0 1,0 6.0,0 a3.0,3.0 0 1,0 -6.0,0" />
+
+    <!-- Specular Dot -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M56.0,45.6 m-1.0,0 a1.0,1.0 0 1,0 2.0,0 a1.0,1.0 0 1,0 -2.0,0" />
+
+    <!-- Crisp Vector "W T P" Monogram inside Lower Shield -->
+    <!-- W -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M38.5,64.2 L40.3,72.2 L42.5,66.2 L44.7,72.2 L46.5,64.2"
+        android:strokeColor="#FFF8FAFC"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.0" />
+    <!-- T -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M50.5,64.2 L57.5,64.2 M54.0,64.2 L54.0,72.2"
+        android:strokeColor="#FF00E5FF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.0" />
+    <!-- P -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M61.5,72.2 L61.5,64.2 L65.5,64.2 C67.0,64.2 67.8,65.1 67.8,66.4 C67.8,67.7 67.0,68.6 65.5,68.6 L61.5,68.6"
+        android:strokeColor="#FFF8FAFC"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.0" />
+</vector>
